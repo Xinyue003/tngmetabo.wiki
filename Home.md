@@ -1,11 +1,9 @@
 Welcome to tngmetabo!
 
-This is Xinyue.
-I am interested in the relationships between psychiatric traits (especially eating disorders) and dietary intake, body compositions and metabolism!
+This is Xinyue. I am passionate about exploring the relationships between psychiatric traits (especially eating disorders) and dietary intake, body composition, and metabolism!
 
-Currently the dietary intake data is still on the way, which will make big progress developing the quality and quantity with the help of AI and modern devices, like calculate calories by photo. I want to find some potential bonds with eating behaviours and mental health in the near future. For us, genes can't change that but eating behavior can. Let foods make us better!
+Currently, the quality of dietary intake data still needs improvement. However, with the advancement of AI and modern devices, such as calorie calculation by photo, we are making significant progress in enhancing the quality and quantity of this data. My goal is to uncover potential connections between eating behaviors and mental health in the near future. While our genes are immutable, our eating habits can be changed for the better. Let's allow food to enhance our well-being!
 
-Understanding metabolism is a good way to know what happened in our body as the process of our intake. If we know the function of specific type of cars(body) burn their proper fuel (foods), the cars can be maintained in a good condition. And body compositions can be seen as a long term outcome of eating and metabolism, which have shown obviously connections with mental health. So body compositions will still be considered throughout the analysis.
+Understanding metabolism provides valuable insights into what happens in our bodies during the process of intake. If we comprehend how specific types of "cars" (bodies) burn their appropriate "fuel" (foods), we can maintain them in optimal condition. Body composition, as a long-term outcome of eating and metabolism, has shown clear connections to mental health. Therefore, it will be a key consideration throughout my analysis.
 
-Overall, I would like to start my study with metabolites - hundreds of the biomarkers. Let me know if you have comments cuz I am always on the way learning coding and genomics!
-
+In summary, I would like to start my study with metabolites - hundreds of biomarkers. Please feel free to share any comments or suggestions, as I am continually learning about coding and genomics!
